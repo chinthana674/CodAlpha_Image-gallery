@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive image gallery built with HTML, CSS and JavaScript.">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">Visual Collection</p>
+            <h1>My Image Gallery</h1>
+            <p class="hero-description">Explore a collection of beautiful moments.</p>
+        </div>
+    </header>
+    <main class="gallery-container">
+        <div class="filters" aria-label="Gallery filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="travel">Travel</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+        </div>
+        <section class="gallery" id="gallery" aria-label="Image gallery">
+            <article class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7" alt="Mountain landscape">
+                <div class="image-overlay"><span>Nature</span></div>
+            </article>
+            <article class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Tropical beach">
+                <div class="image-overlay"><span>Travel</span></div>
+            </article>
+            <article class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625" alt="Modern architecture">
+                <div class="image-overlay"><span>Architecture</span></div>
+            </article>
+            <article class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Green forest">
+                <div class="image-overlay"><span>Nature</span></div>
+            </article>
+            <article class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Scenic travel destination">
+                <div class="image-overlay"><span>Travel</span></div>
+            </article>
+            <article class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" alt="City building">
+                <div class="image-overlay"><span>Architecture</span></div>
+            </article>
+        </section>
+    </main>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="">
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
